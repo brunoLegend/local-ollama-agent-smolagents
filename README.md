@@ -22,6 +22,12 @@ Gradio passes each chat message to `CodeAgent`. The agent asks the Ollama model 
 - [Ollama](https://ollama.com/) installed and running
 - The `qwen2:7b` model downloaded in Ollama
 
+## Tested hardware
+
+- CPU: AMD Ryzen 7 9800X3D
+- GPU: NVIDIA GeForce RTX 5070 Ti with 16 GB VRAM
+- Memory: 32 GB DDR5-6000 CL28
+
 ## Setup on Windows
 
 Open PowerShell in this project folder and create a virtual environment:
