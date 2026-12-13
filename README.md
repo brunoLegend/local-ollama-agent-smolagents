@@ -28,6 +28,17 @@ Gradio passes each chat message to `CodeAgent`. The agent asks the Ollama model 
 - GPU: NVIDIA GeForce RTX 5070 Ti with 16 GB VRAM
 - Memory: 32 GB DDR5-6000 CL28
 
+## Practical minimum hardware
+
+These are estimated minimums for the configured `qwen2:7b` model, not official Ollama requirements. Ollama lists this model download at about 4.4 GB; the running model also needs memory for the context and runtime.
+
+- Memory: 16 GB system RAM
+- CPU: a modern 64-bit processor; CPU inference works but will be slower
+- GPU: optional. For GPU inference, aim for at least 8 GB VRAM; more VRAM gives additional room for the model and context
+- Storage: at least 10 GB free for Ollama, the model, Python environment, and project files
+
+The app is expected to run more comfortably with 32 GB RAM and a GPU with 12 GB or more VRAM. Actual performance varies with context length, other running applications, and how much of the model Ollama can place on the GPU. [Ollama's Qwen2 listing](https://ollama.com/library/qwen2) shows the `qwen2:7b` download size.
+
 ## Setup on Windows
 
 Open PowerShell in this project folder and create a virtual environment:
