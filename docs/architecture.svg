@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="title desc">
+  <title id="title">Local Ollama agent architecture</title>
+  <desc id="desc">A user sends a message to the Gradio interface. Gradio sends it to the smolagents CodeAgent, which exchanges prompts and responses with the Ollama Qwen model. The CodeAgent executes generated Python locally, can call custom tools, and returns the final answer to Gradio.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#526277"/></marker>
+    <style>
+      .box{fill:#f4f7fb;stroke:#506784;stroke-width:2;rx:14}
+      .agent{fill:#e9f2ff;stroke:#2764a5}
+      .model{fill:#edf8f2;stroke:#30865b}
+      .tool{fill:#fff6e8;stroke:#a96b15}
+      .title{font:600 19px Arial,sans-serif;fill:#172b44}
+      .sub{font:14px Arial,sans-serif;fill:#42546b}
+      .edge{stroke:#526277;stroke-width:2.5;fill:none;marker-end:url(#arrow)}
+      .label{font:13px Arial,sans-serif;fill:#42546b}
+    </style>
+  </defs>
+  <rect x="28" y="116" width="150" height="82" class="box"/>
+  <text x="103" y="151" text-anchor="middle" class="title">User</text>
+  <text x="103" y="175" text-anchor="middle" class="sub">chat message</text>
+  <rect x="230" y="116" width="180" height="82" class="box"/>
+  <text x="320" y="151" text-anchor="middle" class="title">Gradio UI</text>
+  <text x="320" y="175" text-anchor="middle" class="sub">Gradio_UI.py</text>
+  <rect x="470" y="92" width="210" height="130" class="box agent"/>
+  <text x="575" y="131" text-anchor="middle" class="title">smolagents</text>
+  <text x="575" y="157" text-anchor="middle" class="title">CodeAgent</text>
+  <text x="575" y="190" text-anchor="middle" class="sub">plans · runs code · observes</text>
+  <rect x="740" y="40" width="190" height="82" class="box model"/>
+  <text x="835" y="75" text-anchor="middle" class="title">Ollama + Qwen</text>
+  <text x="835" y="99" text-anchor="middle" class="sub">local language model</text>
+  <rect x="740" y="194" width="190" height="82" class="box tool"/>
+  <text x="835" y="229" text-anchor="middle" class="title">Python tools</text>
+  <text x="835" y="253" text-anchor="middle" class="sub">timezone · character match</text>
+  <path d="M178 157 H228" class="edge"/>
+  <path d="M410 157 H468" class="edge"/>
+  <path d="M680 123 C708 123 707 81 738 81" class="edge"/>
+  <path d="M738 97 C708 97 707 139 680 139" class="edge"/>
+  <path d="M680 183 C708 183 707 235 738 235" class="edge"/>
+  <path d="M738 215 C708 215 707 175 680 175" class="edge"/>
+  <text x="704" y="65" text-anchor="middle" class="label">prompt / response</text>
+  <text x="704" y="267" text-anchor="middle" class="label">calls / results</text>
+</svg>

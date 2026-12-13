@@ -9,6 +9,12 @@ A local Gradio chat app built with [smolagents](https://github.com/huggingface/s
 - A timezone lookup tool
 - A character comparison tool
 
+## Architecture
+
+![Project architecture](docs/architecture.svg)
+
+Gradio passes each chat message to `CodeAgent`. The agent asks the Ollama model what to do, then executes generated Python locally. That code can call the registered tools; execution results are sent back to the model until it returns a final answer.
+
 ## Requirements
 
 - Windows, macOS, or Linux
